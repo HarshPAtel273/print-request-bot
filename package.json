@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@vercel/blob": "^2.8.2",
+    "pdfjs-dist": "^6.4.299"
+  },
+  "overrides": {
+    "zod": "^4.6.7"
+  }
+}
